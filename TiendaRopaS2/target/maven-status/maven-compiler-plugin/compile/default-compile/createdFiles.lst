@@ -1,0 +1,15 @@
+descuento\Decorator.class
+descuento\RopaDiscountDecorator.class
+descuento\CalzadoDiscountDecorator.class
+command\AplicarDescuentoRopaCommand.class
+modelo\Categoria.class
+command\AplicarDescuentoCalzadoCommand.class
+com\mycompany\tiendaropas2\TiendaRopaS2.class
+command\Command.class
+command\Invoker.class
+modelo\Pedido.class
+modelo\Producto.class
+singleton\DiscountManager.class
+descuento\Component.class
+command\AgregarProductoCommand.class
+command\EliminarProductoCommand.class
